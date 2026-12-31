@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Page Not Found | Sarvottam Computer Education</title>
+<script>
+// GitHub Pages shows this file for any wrong address, so resolve links from the site root.
+if (location.protocol !== 'file:') {
+  const parts = location.pathname.split('/').filter(Boolean), base = document.createElement('base');
+  base.href = location.hostname.endsWith('.github.io') && parts.length > 1 ? '/' + parts[0] + '/' : '/';
+  document.head.appendChild(base);
+}
+</script>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:'Segoe UI',system-ui,sans-serif;background:#0878c9;color:#17233c;text-align:center}
+main{box-sizing:border-box;width:min(680px,94vw);margin:20px 0;padding:24px;background:#fff;border-radius:16px;border-top:10px solid #ffe21a}
+.brand{display:flex;gap:10px;align-items:center;justify-content:center;font-weight:700;color:#0b2e6f}.brand img{width:56px}
+.num{font-size:clamp(90px,28vw,180px);font-weight:900;line-height:1;margin:8px 0;color:#d81f2a;text-shadow:6px 6px 0 #ffe21a}
+h1{color:#0b2e6f;margin:8px 0}svg{width:min(260px,80%);height:auto}
+a,button{display:inline-block;margin:6px;padding:11px 20px;border:0;border-radius:6px;font:600 16px inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+.home{background:#d81f2a;color:#fff}.back{background:#0b2e6f;color:#fff}.help{color:#0878c9;text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:3px solid #f59e0b}
+</style></head><body><main>
+<div class="brand"><img src="images/logo.png" alt="">Sarvottam Computer Education</div>
+<div class="num">404</div>
+<svg viewBox="0 0 260 160" role="img" aria-label="Computer screen with a question mark">
+<rect x="40" y="10" width="180" height="112" rx="10" fill="#0b2e6f"/><rect x="50" y="20" width="160" height="92" rx="4" fill="#e3f1fc"/>
+<text x="130" y="90" font-size="70" font-weight="700" text-anchor="middle" fill="#d81f2a">?</text>
+<path d="M112 122h36l8 22h-52z" fill="#0878c9"/><rect x="80" y="144" width="100" height="9" rx="4" fill="#0b2e6f"/>
+<circle cx="24" cy="40" r="9" fill="#ffe21a"/><circle cx="240" cy="100" r="12" fill="#ffe21a"/></svg>
+<h1>Page Not Found</h1><p>The page may have moved, or the address may be typed wrongly.</p>
+<a class="home" href="index.html">Go to Homepage</a> <button class="back" type="button" id="back">Back</button><br>
+<a class="help" href="support.html">Contact Support</a>
+</main><script>
+document.getElementById('back').onclick = () => { if (history.length > 1) history.back(); else location.href = new URL('index.html', document.baseURI); };
+</script></body></html>
